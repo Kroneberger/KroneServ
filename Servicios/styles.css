@@ -1,6 +1,6 @@
 header {
     background: linear-gradient(180deg, #111d, #2226, #111d),
-                url("/Pagina Principal/imagenes/Clasico Invierno.png") center;
+                url("../Pagina Principal/imagenes/Clasico Invierno.png") center;
     background-size: cover;
 }
 
